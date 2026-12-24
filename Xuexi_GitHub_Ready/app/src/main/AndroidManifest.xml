@@ -1,0 +1,39 @@
+<manifest xmlns:android="http://schemas.android.com/apk/res/android">
+    <uses-permission android:name="android.permission.INTERNET" />
+    <uses-permission android:name="android.permission.MODIFY_AUDIO_SETTINGS" />
+
+    <application
+        android:allowBackup="true"
+        android:icon="@drawable/logo_xuexi"
+        android:label="Xuexi"
+        android:roundIcon="@drawable/logo_xuexi"
+        android:supportsRtl="true"
+        android:theme="@style/AppTheme">
+        <activity android:name=".SettingsActivity" android:screenOrientation="portrait" />
+        <activity android:name=".ReminderActivity" android:screenOrientation="portrait" />
+        <activity android:name=".AchievementsActivity" android:screenOrientation="portrait" />
+        <activity android:name=".StudyPlanActivity" android:screenOrientation="portrait" />
+        <activity android:name=".QuizHistoryActivity" android:screenOrientation="portrait" />
+        <activity android:name=".ProgressTrackerActivity" android:screenOrientation="portrait" />
+        <activity android:name=".DialoguesActivity" android:screenOrientation="portrait" />
+        <activity android:name=".GrammarActivity" android:screenOrientation="portrait" />
+        <activity android:name=".WritingPracticeActivity" android:screenOrientation="portrait" />
+        <activity android:name=".ListeningPracticeActivity" android:screenOrientation="portrait" />
+        <activity android:name=".FavoritesActivity" android:screenOrientation="portrait" />
+        <activity android:name=".FlashcardsActivity" android:screenOrientation="portrait" />
+        <activity android:name=".DailyWordActivity" android:screenOrientation="portrait" />
+        <activity android:name=".ProfileActivity" android:screenOrientation="portrait" />
+        <activity android:name=".ExamActivity" android:screenOrientation="portrait" />
+        <activity android:name=".QuizActivity" android:screenOrientation="portrait" />
+        <activity android:name=".TextsActivity" android:screenOrientation="portrait" />
+        <activity android:name=".WordsActivity" android:screenOrientation="portrait" />
+        <activity android:name=".LevelActivity" android:screenOrientation="portrait" />
+        <activity android:name=".MainActivity" android:screenOrientation="portrait" />
+        <activity android:name=".AuthActivity" android:exported="true" android:screenOrientation="portrait">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
+    </application>
+</manifest>
